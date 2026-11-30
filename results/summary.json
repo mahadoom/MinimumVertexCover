@@ -1,0 +1,27 @@
+{
+  "instances": 140,
+  "timing_rows": 1300,
+  "exact_instances": 132,
+  "certified": 117,
+  "timeouts": [
+    "random-32-0.5-5405",
+    "random-32-0.5-5406",
+    "random-32-0.5-5407",
+    "random-28-0.8-5405",
+    "random-28-0.8-5406",
+    "random-28-0.8-5407",
+    "random-32-0.8-5405",
+    "random-32-0.8-5406",
+    "random-32-0.8-5407",
+    "complete-24-0-5405",
+    "complete-24-0-5406",
+    "complete-24-0-5407",
+    "complete-32-0-5405",
+    "complete-32-0-5406",
+    "complete-32-0-5407"
+  ],
+  "ratio_min": 1.0,
+  "ratio_median": 1.5,
+  "ratio_max": 2.0,
+  "paired_nonempty": 117
+}

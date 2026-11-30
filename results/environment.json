@@ -1,0 +1,19 @@
+{
+  "python": "3.14.8 (v3.14.8:8e6e75d9102, Sep 30 2026, 14:34:30) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "processor": "arm",
+  "logical_cpus": 10,
+  "timer": "namespace(implementation='mach_absolute_time()', monotonic=True, adjustable=False, resolution=4.166666666666666e-08)",
+  "timeout_seconds": 2.0,
+  "repetitions": 5,
+  "seeds": [
+    5405,
+    5406,
+    5407
+  ],
+  "greedy_target_batch_seconds": 0.01,
+  "hardware": "Apple M5, 24 GiB memory",
+  "matplotlib": "3.11.2",
+  "reportlab": "5.1.0"
+}
